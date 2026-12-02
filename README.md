@@ -164,6 +164,48 @@ ret
 ## Output
 <img width="886" height="596" alt="image" src="https://github.com/user-attachments/assets/17c4b1c4-e345-4214-bec6-16d6c5102e5c" />
 
+## NOR of 8 bit numbers ALP
+```
+Org 100h
+Mov bx, [1100h]
+Mov cx, [1102h]
+OR bx,cx
+NOT bx
+ret
+```
+
+## Output
+<img width="871" height="587" alt="image" src="https://github.com/user-attachments/assets/4eb24ed4-fec6-4391-a2a1-a8f73db4e376" />
+
+## XOR of 8 bit number ALP
+```
+Org 100h
+Mov bx, [1100h]
+Mov cx, [1102h]
+XOR bx,cx
+ret
+```
+
+## Output 
+<img width="868" height="580" alt="image" src="https://github.com/user-attachments/assets/33ee48e2-6352-4346-83b5-44a0947818a4" />
+
+## EX-NOR of 8 bit number ALP
+```
+Org 100h
+Mov bx, [1100h]
+Mov cx, [1102h]
+XOR bx,cx
+NOT bx
+ret
+```
+
+## Output
+<img width="887" height="595" alt="image" src="https://github.com/user-attachments/assets/4dfbc05a-dd72-470b-82aa-59131b1c9a4e" />
+
+
+## Result :
+ The execution of ALP on fundamental arithmetic and logical operations is successfully completed.
+
 
 
 
