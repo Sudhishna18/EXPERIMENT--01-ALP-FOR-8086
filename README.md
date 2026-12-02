@@ -85,6 +85,49 @@ ret
 ## Output  
  <img width="780" height="475" alt="image" src="https://github.com/user-attachments/assets/9b3cdd0c-cc7f-4177-a3be-36b0c7447d2b" />
 
+## Subtraction   of 8 bit numbers  ALP 
+```
+Org 100h
+Mov ax,[1100h]
+Mov bx,[1102h]
+Sub ax, bx
+Mov [1200h], ax
+ret
+```
+ 
+## Output  
+<img width="762" height="433" alt="image" src="https://github.com/user-attachments/assets/8b5697cc-0c54-48e7-a9ba-a28a4a70016e" />
+
+## Multiplication alp 
+```
+Org 100h
+Mov ax, [1100h]
+Mov bx, [1102h]
+Mul bx
+Mov [1200h], ax
+Mov [1202h], dx
+ret
+```
+
+ ## Output  
+<img width="868" height="505" alt="image" src="https://github.com/user-attachments/assets/3bf08746-8be8-4029-a25c-6bde07fe4bd6" />
+
+
+## Division alp 
+```
+Org 100h
+Mov ax, [1100h]
+Mov bx, [1102h]
+div bx
+Mov [1200h], ax
+Mov [1202h], dx
+ret
+```
+
+## Output  
+<img width="872" height="527" alt="image" src="https://github.com/user-attachments/assets/04b98b92-48e3-4610-b95d-7c8ecc8f3ede" />
+
+
 
 
 
