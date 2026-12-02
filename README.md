@@ -53,6 +53,38 @@ Running The Emulator (emu8086) Intro 8086 Microprocessor Emulator, also known as
 
 
 ![image](https://user-images.githubusercontent.com/36288975/189273273-9bb36ec1-e2e8-4892-8d35-37707332bfdc.png)
+ 
+10.	If no errors are found click on run the program and check the status of various flags in the flags tab as shown below 
+
+
+
+
+
+
+![image](https://user-images.githubusercontent.com/36288975/189273277-113a2a33-4a40-4ff8-95a5-ecd3a1f504fe.png)
+
+
+
+
+
+
+
+## Programs for arithmetic  operations
+
+## Addition  of 8 bit ALP 
+```
+Org 100h
+Mov ax, [1100h]
+Mov bx, [1102h]
+Add ax,bx
+Mov [1200h],ax
+ret
+```
+
+
+## Output  
+ <img width="780" height="475" alt="image" src="https://github.com/user-attachments/assets/9b3cdd0c-cc7f-4177-a3be-36b0c7447d2b" />
+
 
 
 
